@@ -1,0 +1,12 @@
+numpy
+pandas
+openai
+neo4j
+pyvis==0.3.2
+python-dotenv
+faiss-cpu
+onnxruntime
+tokenizers
+
+starlette
+uvicorn
